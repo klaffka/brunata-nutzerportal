@@ -154,3 +154,7 @@ und die Bereitstellung als Open Source!
 - Alle Daten bleiben im eigenen HA-Setup; es werden nur die normalen Portal-Endpunkte
   aufgerufen, die auch die Browser-Oberfläche nutzt.
 - `.env` und `notes` enthalten echte Zugangsdaten — nicht committen/teilen.
+- Das Icon in `custom_components/brunata_nutzerportal/brand/` ist das
+  BRUdirekt-App-Symbol der Brunata-Metrona GmbH und gehört deren Inhabern. Es wird
+  nur zur Kennzeichnung der Integration verwendet; es besteht keine Verbindung zu
+  Brunata-Metrona.
